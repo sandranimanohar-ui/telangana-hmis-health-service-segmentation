@@ -1,0 +1,8 @@
+{
+  "name": "Remix Telangana District Health-Service Segmentation",
+  "description": "Data analyst case study on Telangana district-year HMIS health-service segmentation (FY2018-19 to FY2020-21 provisional) with Hyderabad focus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
